@@ -1,0 +1,6 @@
+opencv-python>=4.9
+numpy
+fastapi
+uvicorn
+python-multipart
+openpyxl
